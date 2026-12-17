@@ -1,5 +1,5 @@
 from __future__ import print_function
-import pkg_resources
+import os
 import xml.etree.ElementTree as ET
 
 
@@ -773,7 +773,7 @@ def read_instruction_set(filename=None):
     :param filename: path to an XML file with instruction set data
     """
     if filename is None:
-        data = pkg_resources.resource_stream("opcodes", "k1om.xml")
+        data = os.path.join(os.path.dirname(os.path.abspath(__file__)), "k1om.xml")
         xml_tree = ET.parse(data)
     else:
         xml_tree = ET.parse(filename)
