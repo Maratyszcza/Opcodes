@@ -22,7 +22,6 @@ setup(
     packages=["opcodes"],
     package_data={"opcodes": ["x86.xml", "x86_64.xml", "k1om.xml"]},
     keywords=["assembly", "assembler", "asm", "opcodes", "x86", "x86-64", "isa", "cpu"],
-    install_requires=["setuptools"],
     requires=[],
     classifiers=[
         "Development Status :: 4 - Beta",
